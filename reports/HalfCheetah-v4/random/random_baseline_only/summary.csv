@@ -1,0 +1,2 @@
+run,best_return,best_step,last_return,last_step,drawdown,tail_mean_return,tail_mean_value_loss,rank_by_last
+seed_1,0.0,2048.0,-296.86254776000976,999424.0,-296.86254776000976,-294.44299310684204,0.0,1

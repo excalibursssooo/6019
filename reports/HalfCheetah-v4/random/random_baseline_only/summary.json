@@ -1,0 +1,13 @@
+[
+  {
+    "run":"seed_1",
+    "best_return":0.0,
+    "best_step":2048.0,
+    "last_return":-296.86254776,
+    "last_step":999424.0,
+    "drawdown":-296.86254776,
+    "tail_mean_return":-294.4429931068,
+    "tail_mean_value_loss":0.0,
+    "rank_by_last":1
+  }
+]
